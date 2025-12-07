@@ -17,4 +17,8 @@ fun main() {
 
     println("El nom és $nom3 i té $edat2 anys")
     println("D'aquí a 10 anys tindrà ${edat2 + 10} anys")
+
+    var numero = 1
+    val texto = "El número és $numero"
+    println(texto)
 }
